@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
           ? details.participants
               .map(
                 (participant) =>
-                  `<li><span class="participant-email">${participant}</span><button type="button" class="delete-participant" data-participant="${encodeURIComponent(participant)}" data-activity="${encodeURIComponent(name)}" aria-label="Unregister ${participant}" title="Unregister participant">🗑️</button></li>`
+                  `<li><span class="participant-email">${participant}</span><button type="button" class="delete-participant" data-participant="${encodeURIComponent(participant)}" data-activity="${encodeURIComponent(name)}" aria-label="Unregister ${participant}" title="Unregister participant">❌</button></li>`
               )
               .join("")
           : "<li class=\"no-participants\">No participants yet</li>";
